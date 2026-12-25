@@ -13,8 +13,9 @@ Status: Planung abgeschlossen; Implementierung noch nicht begonnen.
 - `origin/main` nur per PR (öffentliches GH-Repo `mc-chaos/gsd-verteiltertaschenrechner-java`)
 
 ## Blockers / Notes
-- GSD-Subagent-Definitionen sind nicht global installiert (`npx @opengsd/gsd-core@latest --global` installiert sie); Planung erfolgt inline.
+- GSD-Subagenten projektlokal installiert: `.opencode/agents` (65 Agent-Definitionen, `agents_installed: true`, `missing_agents: 0`).
 - Skills installiert: gh-cli, podman, project-manager-backlog, 9 Superpowers-Process-Skills, 7 Java/Spring-Skills (awesome-copilot).
+- `.opencode/gsd-core/` ist in `.gitignore` (Installer-Laufzeit, reproduzierbar via `npx @opengsd/gsd-core@latest --opencode`).
 
 ## Next Action
 `/gsd-discuss-phase 1` oder direkt Start mit Backlog-Task `TASK-2.1.1` (M0-Basis) nach Planning-Gate-Freigabe.

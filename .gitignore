@@ -1,0 +1,2 @@
+# GSD installer runtime (reproducible via npx @opengsd/gsd-core@latest --opencode)
+.opencode/gsd-core/
